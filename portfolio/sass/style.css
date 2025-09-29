@@ -75,7 +75,7 @@ h3, .header3 {
 
 .logo {
   display: inline-block;
-  background-image: url(../../images/logo.svg);
+  background-image: url(../images/logo.svg);
   background-size: cover;
   width: 20px;
   height: 20px;
@@ -103,7 +103,7 @@ h3, .header3 {
   text-decoration: none;
 }
 .link-button::after {
-  content: url(../../images/arrow-down.svg);
+  content: url(../images/arrow-down.svg);
   display: inline-block;
   vertical-align: middle;
   margin-left: 8px;
@@ -138,7 +138,7 @@ h3, .header3 {
   writing-mode: vertical-rl;
   transform: rotate(180deg);
   padding: 60px 22px;
-  width: 60px;
+  width: 16px;
 }
 .hero__line span {
   display: inline-block;
@@ -163,7 +163,7 @@ h3, .header3 {
 
 .hero__statistics {
   display: flex;
-  gap: 58px;
+  gap: 56px;
 }
 
 .statistics__item {
