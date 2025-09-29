@@ -11,6 +11,7 @@ body {
     @extend %base-font;
     @include font(1.6rem, 2.4rem);
     background-color: $color-dark;
+    overflow-x: hidden
 }
 
 h1 {

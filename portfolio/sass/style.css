@@ -1,4 +1,4 @@
-.navigation li {
+.slider__track, .navigation li {
   transition: all 0.3s ease;
 }
 
@@ -25,6 +25,7 @@ body {
   font-weight: 400;
   font-style: normal;
   background-color: #222222;
+  overflow-x: hidden;
 }
 
 h1 {
@@ -229,6 +230,63 @@ h3, .header3 {
 
 .card__text > h2 {
   padding-bottom: 12px;
+}
+
+.portfolio__wrapper {
+  padding: 60px 20px;
+}
+
+.portfolio__title {
+  color: #FFFFFF;
+  padding-bottom: 40px;
+  max-width: 360px;
+}
+
+.portfolio__title > h2 {
+  padding-bottom: 12px;
+}
+
+.portfolio__slider {
+  position: relative;
+  overflow: hidden;
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+}
+
+.slider__track {
+  scrollbar-width: none;
+  overflow-x: auto;
+  display: flex;
+  gap: 20px;
+}
+.slider__track :nth-child(1), .slider__track :nth-child(3), .slider__track :nth-child(5), .slider__track :nth-child(8), .slider__track :nth-child(11) {
+  padding-top: 120px;
+}
+.slider__track :nth-child(2), .slider__track :nth-child(6), .slider__track :nth-child(9) {
+  padding-top: 217px;
+}
+.slider__track img {
+  height: 100%;
+}
+
+.slider__zone {
+  position: absolute;
+  top: 0;
+  width: 30%;
+  height: 100%;
+  z-index: 2;
+}
+.slider__zone_left {
+  left: 0;
+}
+.slider__zone_right {
+  right: 0;
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .slider__zone {
+    display: none;
+  }
 }
 
 /*# sourceMappingURL=style.css.map */
