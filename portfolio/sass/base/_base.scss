@@ -1,47 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
 html {
     font-size: 10px;
 }
 
 body {
-    font-family: "Mulish", sans-serif;
-    font-size: 1.6rem;
+    @extend %base-font;
+    @include font(1.6rem, 2.4rem);
     background-color: $color-dark;
 }
 
 h1 {
-    font-family: "Oswald", sans-serif;
-    font-size: 11.6rem;
-    font-weight: 300;
+    @extend %title-font;
+    @include font(11.6rem, 13.2rem, 300);
     text-transform: uppercase;
 }
 
 h2 {
-    font-family: "Oswald", sans-serif;
-    font-size: 3.2rem;
-    font-weight: 400;
+    @extend %title-font;    
+    @include font(3.2rem, 4rem);
 }
 
-h3 {
-    font-family: "Oswald", sans-serif;
-    font-size: 2rem;
-    font-weight: 400;
+h3, .header3 {
+    @extend %title-font;
+    @include font(2rem, 2.8rem);
+    text-transform: uppercase;
 }
 
 .decoration-text {
-    font-family: "Oswald", sans-serif;
-    font-size: 4.8rem;
-    font-weight: 300;
+    @extend %title-font;
+    @include font(4.8rem, 5.4rem, 300);
 }
 
 .uppercase-text {
-    font-family: "Oswald", sans-serif;
-    font-size: 1.6rem;
-    font-weight: 400;
+    @extend %title-font;
+    @include font(1.6rem, 2.4rem);
     text-transform: uppercase;
 }
 
 .small-text {
-    font-family: "Mulish", sans-serif;
-    font-size: 1.2rem;
-    font-weight: 400;
+    @extend %base-font;
+    @include font(1.2rem, 1.6rem, 500);
 }
