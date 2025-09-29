@@ -1,0 +1,12 @@
+.link-button {
+    color: $color-light;
+    @extend %base-font;
+    @include font(1.6rem, 2.4rem);
+    text-decoration: none;
+    &::after {
+        content: url(../../images/arrow-down.svg);
+        display: inline-block;
+        vertical-align: middle;
+        margin-left: 8px;
+    }
+}
