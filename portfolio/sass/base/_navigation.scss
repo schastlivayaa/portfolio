@@ -1,0 +1,13 @@
+.navigation {
+    display: flex;
+    
+    li {
+        list-style: none;
+        padding: 18px 20px;
+        cursor: pointer;
+        @extend %transition;
+        &:hover {
+            color: $color-hover;
+        }
+    }
+}
