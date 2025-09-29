@@ -22,6 +22,7 @@ h1 {
 h2 {
     @extend %title-font;    
     @include font(3.2rem, 4rem);
+    text-transform: uppercase;
 }
 
 h3, .header3 {
