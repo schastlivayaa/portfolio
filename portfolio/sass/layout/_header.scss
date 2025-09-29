@@ -1,0 +1,33 @@
+.header {
+    color: $color-light;
+}
+
+.header__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: inline-block;
+    background-image: url(../../images/logo.svg);
+    background-size: cover;
+    width: 20px;
+    height: 20px;
+    margin: 20px;
+}
+
+.navigation {
+    display: flex;
+    
+    li {
+        list-style: none;
+        padding: 18px 20px;
+        cursor: pointer;
+        transition: all ease .3s;
+    }
+
+    li:hover {
+        color: $color-hover;
+    }
+}
