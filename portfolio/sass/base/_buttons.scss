@@ -16,4 +16,10 @@
     color: $color-light;
     padding: 18px 20px;
     border: none;
+    cursor: pointer;
+    @extend %transition;
+    &:hover {
+        background-color: $color-hover;
+        color: $color-dark;
+    }
 }

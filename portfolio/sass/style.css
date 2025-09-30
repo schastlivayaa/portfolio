@@ -1,9 +1,9 @@
 .accordion__icon::before,
-.accordion__icon::after, .accordion__item__title, .accordion__item, .slider__track, .navigation li {
+.accordion__icon::after, .accordion__item__title, .accordion__item, .slider__track, .form__input, .book-btn, .navigation li {
   transition: all 0.4s ease;
 }
 
-.uppercase-text, .decoration-text, h3, .header3, h2, h1 {
+.form__input::placeholder, .form__input, .uppercase-text, .decoration-text, h3, .header3, h2, h1 {
   font-family: "Oswald", sans-serif;
 }
 
@@ -123,6 +123,11 @@ h3, .header3 {
   color: #FFFFFF;
   padding: 18px 20px;
   border: none;
+  cursor: pointer;
+}
+.book-btn:hover {
+  background-color: #FF3C3C;
+  color: #222222;
 }
 
 .wrapper {
@@ -138,6 +143,69 @@ h3, .header3 {
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+
+.footer {
+  background-color: #FFFFFF;
+}
+
+.footer__title {
+  text-align: center;
+  padding: 40px 0 20px 0;
+}
+
+.footer__contacts {
+  background-color: #222222;
+}
+
+.footer__form {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding-bottom: 20px;
+}
+.footer__form > button {
+  width: 200px;
+}
+.footer__form .form__input:nth-child(2)::placeholder {
+  color: #222222;
+}
+
+.form__input {
+  max-width: 380px;
+  min-width: 200px;
+  width: 100%;
+  padding: 18px 12px;
+  border: 1px solid #222222;
+  font-size: 1.6rem;
+  line-height: 2.4rem;
+  font-weight: 400;
+  font-style: normal;
+  text-transform: uppercase;
+}
+.form__input::placeholder {
+  font-size: 1.6rem;
+  line-height: 2.4rem;
+  font-weight: 400;
+  font-style: normal;
+  text-transform: uppercase;
+}
+.form__input:hover {
+  border-color: #FF3C3C;
+}
+
+.footer__contacts {
+  display: flex;
+  justify-content: center;
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  padding: 20px 0;
+}
+
+.footer__link {
+  text-decoration: none;
+  padding: 18px 20px;
+  color: #FFFFFF;
 }
 
 #hero {
