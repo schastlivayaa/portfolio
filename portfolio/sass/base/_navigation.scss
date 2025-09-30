@@ -6,6 +6,17 @@
         padding: 18px 20px;
         cursor: pointer;
         @extend %transition;
+        a {
+            color: $color-light;
+            @extend %title-font;
+            @include font(1.6rem, 2.4rem);
+            text-decoration: none;
+            @extend %transition;
+
+            &:hover {
+                color: $color-hover;
+            }
+        }
         &:hover {
             color: $color-hover;
         }
