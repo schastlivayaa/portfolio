@@ -9,6 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,400..500&family=Oswald:wght@300..400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./sass/style.css">
     <link rel="stylesheet" href="./sass/base/modern-normalize.css">
+    <link rel="icon" href="./images/logo.svg" type="image/svg+xml">
 </head>
 <body>
 
@@ -25,11 +26,11 @@
             <span class="logo"></span>
             <nav class="header__navigation">
                 <ul class="navigation uppercase-text">
-                    <li>About me</li>
-                    <li>Portfolio</li>
-                    <li>Price</li>
-                    <li>FAQ</li>
-                    <li>Contacts</li>
+                    <li><a href="#about-me">About me</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#price">Price</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#footer">Contacts</a></li>
                 </ul>
             </nav>
         </div>
@@ -59,7 +60,13 @@
                             <span class="header3">Capture the Moment. Tell Your Story.</span>
                         </div>
 
-                        <a href="#" class="link-button">Scroll down</a>
+                        <a href="#about-me" class="link-button">
+                            Scroll down
+                            <svg class="link-button__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 5V19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M19 12L12 19L5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
                     </div>
 
                     <div class="hero__img">
@@ -292,7 +299,7 @@
             </div>
         </section>
 
-        <footer class="footer">
+        <footer id="footer">
             <div class="wrapper">
                 <h3 class="footer__title">Like my portfolio? Sign up for a shoot!</h3>
                 <div class="footer__form">
