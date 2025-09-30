@@ -108,26 +108,27 @@ h3, .header3 {
   font-style: normal;
   text-decoration: none;
 }
-.navigation li a:hover {
-  color: #FF3C3C;
-}
-.navigation li:hover {
-  color: #FF3C3C;
+@media (hover: hover) and (pointer: fine) {
+  .navigation li a:hover {
+    color: #FF3C3C;
+  }
 }
 
 .link-button {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  text-decoration: none;
   color: #FFFFFF;
   font-size: 1.6rem;
   line-height: 2.4rem;
   font-weight: 400;
   font-style: normal;
-  text-decoration: none;
 }
-.link-button:hover {
-  color: #FF3C3C;
+@media (hover: hover) and (pointer: fine) {
+  .link-button:hover {
+    color: #FF3C3C;
+  }
 }
 .link-button .link-button__icon {
   display: inline-block;
@@ -140,9 +141,11 @@ h3, .header3 {
   border: none;
   cursor: pointer;
 }
-.book-btn:hover {
-  background-color: #FF3C3C;
-  color: #222222;
+@media (hover: hover) and (pointer: fine) {
+  .book-btn:hover {
+    background-color: #FF3C3C;
+    color: #222222;
+  }
 }
 
 .wrapper {
@@ -205,8 +208,10 @@ h3, .header3 {
   font-style: normal;
   text-transform: uppercase;
 }
-.form__input:hover {
-  border-color: #FF3C3C;
+@media (hover: hover) and (pointer: fine) {
+  .form__input:hover {
+    border-color: #FF3C3C;
+  }
 }
 
 .footer__contacts {
@@ -421,12 +426,14 @@ h3, .header3 {
   flex-direction: column;
   justify-content: space-between;
 }
-.price__card:hover {
-  border-color: #FF3C3C;
-}
-.price__card:hover .book-btn {
-  background-color: #FF3C3C;
-  color: #222222;
+@media (hover: hover) and (pointer: fine) {
+  .price__card:hover {
+    border-color: #FF3C3C;
+  }
+  .price__card:hover .book-btn {
+    background-color: #FF3C3C;
+    color: #222222;
+  }
 }
 
 .price__card__info {
@@ -487,11 +494,13 @@ h3, .header3 {
   justify-content: space-between;
   align-items: center;
 }
-.accordion__item__title:hover {
-  color: #FF3C3C;
-}
-.accordion__item__title:hover .accordion__icon::before, .accordion__item__title:hover .accordion__icon::after {
-  background-color: #FF3C3C;
+@media (hover: hover) and (pointer: fine) {
+  .accordion__item__title:hover {
+    color: #FF3C3C;
+  }
+  .accordion__item__title:hover .accordion__icon::before, .accordion__item__title:hover .accordion__icon::after {
+    background-color: #FF3C3C;
+  }
 }
 
 .accordion__icon {

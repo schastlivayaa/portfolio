@@ -12,13 +12,9 @@
             @include font(1.6rem, 2.4rem);
             text-decoration: none;
             @extend %transition;
-
-            &:hover {
+            @include hover {
                 color: $color-hover;
             }
-        }
-        &:hover {
-            color: $color-hover;
         }
     }
 }

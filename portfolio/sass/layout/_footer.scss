@@ -39,7 +39,7 @@
         @include font(1.6rem, 2.4rem);
         text-transform: uppercase;
     }
-    &:hover {
+    @include hover {
         border-color: $color-hover;
     }
 }

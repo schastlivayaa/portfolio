@@ -30,7 +30,7 @@
     flex-direction: column;
     justify-content: space-between;
 
-    &:hover {
+    @include hover {
         border-color: $color-hover;
 
         .book-btn {

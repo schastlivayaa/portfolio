@@ -37,11 +37,12 @@
     justify-content: space-between;
     align-items: center;
     @extend %transition;
-    &:hover {
+    @include hover {
         color: $color-hover;
-    }
-    &:hover .accordion__icon::before, &:hover .accordion__icon::after {
-        background-color: $color-hover;
+        
+        .accordion__icon::before, .accordion__icon::after {
+            background-color: $color-hover;
+        }        
     }
 }
 
