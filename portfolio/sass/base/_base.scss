@@ -45,10 +45,10 @@ h3, .header3 {
 
 .italic-text {
     @extend %base-font;
-    @include font(1.6rem, 2rem, italic);
+    @include font(1.6rem, 2rem, $style: italic);
 }
 
 .small-text {
     @extend %base-font;
-    @include font(1.2rem, 1.6rem, 500);
+    @include font(1.2rem, 1.6rem, medium);
 }
