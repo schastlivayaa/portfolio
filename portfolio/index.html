@@ -11,6 +11,15 @@
     <link rel="stylesheet" href="./sass/base/modern-normalize.css">
 </head>
 <body>
+
+    <div class="modal-overlay" id="modal">
+        <div class="modal">
+        <p>Если вас не затруднит, прошу проверить мою работу позже. Я правда очень старалась, но не успела :(( Большое спасибо за понимание!</p>
+        <button class="ok-btn" id="okBtn">Хорошо!</button>
+        <button class="close-btn" id="closeBtn">Закрыть</button>
+        </div>
+    </div>
+
     <header class="header">
         <div class="wrapper header__wrapper">
             <span class="logo"></span>
@@ -210,6 +219,22 @@
         </section>
     </main>
 
+    <script>
+        const modal = document.getElementById('modal');
+        const okBtn = document.getElementById('okBtn');
+        const closeBtn = document.getElementById('closeBtn');
+
+        okBtn.addEventListener('click', () => {
+            modal.style.display = 'none';
+        });
+        closeBtn.addEventListener('click', () => {
+            modal.style.display = 'none';
+        });
+
+        window.addEventListener('load', () => {
+            modal.style.display = 'flex';
+        });
+    </script>
     <script src="script.js"></script>
 </body>
 </html>
