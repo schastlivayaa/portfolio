@@ -1,0 +1,52 @@
+#price {
+    background-color: $color-light;
+}
+
+.price__wrapper {
+    padding: 60px 20px;
+}
+
+.price__title {
+    padding-bottom: 40px;
+}
+
+.price__title>h2 {
+    padding-bottom: 12px;
+}
+
+.price__cards {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.price__card {
+    width: 320px;
+    height: 500px;
+    border: 1px solid $color-dark;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.price__card__info {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.price__servises {
+    list-style-type: square;
+    margin-left: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.price__card__button {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}

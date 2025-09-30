@@ -43,6 +43,11 @@ h3, .header3 {
     text-transform: uppercase;
 }
 
+.italic-text {
+    @extend %base-font;
+    @include font(1.6rem, 2rem, italic);
+}
+
 .small-text {
     @extend %base-font;
     @include font(1.2rem, 1.6rem, 500);

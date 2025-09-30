@@ -6,7 +6,7 @@
   font-family: "Oswald", sans-serif;
 }
 
-.link-button, .small-text, body {
+.link-button, .small-text, .italic-text, body {
   font-family: "Mulish", sans-serif;
 }
 
@@ -67,6 +67,13 @@ h3, .header3 {
   text-transform: uppercase;
 }
 
+.italic-text {
+  font-size: 1.6rem;
+  line-height: 2rem;
+  font-weight: italic;
+  font-style: normal;
+}
+
 .small-text {
   font-size: 1.2rem;
   line-height: 1.6rem;
@@ -108,6 +115,13 @@ h3, .header3 {
   display: inline-block;
   vertical-align: middle;
   margin-left: 8px;
+}
+
+.book-btn {
+  background-color: #222222;
+  color: #FFFFFF;
+  padding: 18px 20px;
+  border: none;
 }
 
 .wrapper {
@@ -214,7 +228,7 @@ h3, .header3 {
   gap: 40px;
 }
 
-.card {
+.about-me__card {
   display: flex;
   flex-direction: column;
   gap: 40px;
@@ -289,6 +303,58 @@ h3, .header3 {
   .slider__zone {
     display: none;
   }
+}
+#price {
+  background-color: #FFFFFF;
+}
+
+.price__wrapper {
+  padding: 60px 20px;
+}
+
+.price__title {
+  padding-bottom: 40px;
+}
+
+.price__title > h2 {
+  padding-bottom: 12px;
+}
+
+.price__cards {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.price__card {
+  width: 320px;
+  height: 500px;
+  border: 1px solid #222222;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.price__card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.price__servises {
+  list-style-type: square;
+  margin-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.price__card__button {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 /*# sourceMappingURL=style.css.map */
