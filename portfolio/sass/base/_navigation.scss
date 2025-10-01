@@ -1,6 +1,6 @@
 .navigation {
     display: flex;
-    
+
     li {
         list-style: none;
         padding: 18px 20px;
@@ -17,4 +17,52 @@
             }
         }
     }
+}
+
+.burger {
+    display: none;
+}
+
+@media (max-width: $tablet-width) {
+    .navigation {
+        display: none;
+    }
+    .burger {
+        display: block;
+        position: relative;
+        width: 60px;
+        height: 60px;
+        cursor: pointer;
+    }
+}
+
+.burger::after, .burger::before {
+    content: '';
+    position: absolute;
+    right: 20px;
+    height: 2px;
+    background-color: $color-light;
+    @extend %transition;
+}
+
+.burger::after {
+    bottom: 25px;
+    width: 20px;
+}
+
+.burger::before {
+    top: 25px;
+    width: 12px;
+}
+
+#burger-toggle {
+    display: none;
+
+    // &:checked + .burger::after {
+    //     transform: rotate(-45deg);
+    // }
+
+    // &:checked + .burger::before {
+    //     transform: rotate(45deg);
+    // }
 }
