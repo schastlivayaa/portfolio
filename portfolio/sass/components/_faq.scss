@@ -20,6 +20,18 @@
     width: 50%;
 }
 
+@media (max-width: $big-tablet-width) {
+    .faq__wrapper {
+        flex-direction: column;
+    }
+    .faq__title {
+        width: 100%;
+    }
+    .faq__accordion {
+        width: 100%;
+    }
+}
+
 .accordion__item {
     border-bottom: 1px solid $color-light;
     @extend %transition;

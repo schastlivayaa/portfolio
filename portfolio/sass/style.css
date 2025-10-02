@@ -617,6 +617,17 @@ h3, .header3 {
   width: 50%;
 }
 
+@media (max-width: 1024px) {
+  .faq__wrapper {
+    flex-direction: column;
+  }
+  .faq__title {
+    width: 100%;
+  }
+  .faq__accordion {
+    width: 100%;
+  }
+}
 .accordion__item {
   border-bottom: 1px solid #FFFFFF;
 }
