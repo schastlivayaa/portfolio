@@ -91,14 +91,22 @@
 
 .hero__statistics {
     display: flex;
-    gap: 56px;
+    gap: 60px;
+
+    .statistics__item:nth-child(1) {
+        width: 138px;
+    }
+
+    .statistics__item:nth-child(2) {
+        width: 143px;
+    }
 }
 
 .statistics__item {
     display: flex;
     flex-direction: column;
     gap: 8px;
-    width: 143px;
+    // width: 143px;
 
     :nth-child(2) {
         text-align: end;

@@ -368,14 +368,19 @@ h3, .header3 {
 }
 .hero__statistics {
   display: flex;
-  gap: 56px;
+  gap: 60px;
+}
+.hero__statistics .statistics__item:nth-child(1) {
+  width: 138px;
+}
+.hero__statistics .statistics__item:nth-child(2) {
+  width: 143px;
 }
 
 .statistics__item {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  width: 143px;
 }
 .statistics__item :nth-child(2) {
   text-align: end;
@@ -649,7 +654,7 @@ h3, .header3 {
 }
 
 .accordion__item__title {
-  padding: 18px 0;
+  padding: 18px 0 17px 0;
   list-style: none;
   cursor: pointer;
   display: flex;
