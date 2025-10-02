@@ -231,7 +231,7 @@ h3, .header3 {
 @media (max-width: 767px) {
   .footer__form {
     flex-direction: column;
-    max-width: 340px;
+    max-width: 380px;
   }
 }
 .form__input {
