@@ -424,20 +424,45 @@ h3, .header3 {
   gap: 40px;
 }
 
+@media (max-width: 1439px) {
+  .about-me__wrapper {
+    flex-direction: column;
+  }
+}
 .about-me__card {
   display: flex;
   flex-direction: column;
   gap: 40px;
+  width: 440px;
+  margin: 0 auto;
 }
 
 .card__img {
-  width: 440px;
   height: 440px;
   object-fit: cover;
   object-position: center;
   display: block;
 }
 
+@media (max-width: 1439px) {
+  .about-me__card {
+    width: 728px;
+  }
+  .about-me__card:nth-child(3) > img {
+    display: none;
+  }
+  .card__img {
+    height: 728px;
+  }
+}
+@media (max-width: 767px) {
+  .about-me__card {
+    width: 340px;
+  }
+  .card__img {
+    height: 340px;
+  }
+}
 .card__text > h2 {
   padding-bottom: 12px;
 }
