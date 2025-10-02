@@ -218,18 +218,24 @@ h3, .header3 {
   display: flex;
   justify-content: center;
   gap: 8px;
-  padding-bottom: 20px;
+  padding: 0 20px 20px 20px;
+  margin: auto;
 }
 .footer__form > button {
-  width: 200px;
+  min-width: 200px;
 }
 .footer__form .form__input:nth-child(2)::placeholder {
   color: #222222;
 }
 
+@media (max-width: 767px) {
+  .footer__form {
+    flex-direction: column;
+    max-width: 340px;
+  }
+}
 .form__input {
   max-width: 380px;
-  min-width: 200px;
   width: 100%;
   padding: 18px 12px;
   border: 1px solid #222222;
@@ -258,8 +264,14 @@ h3, .header3 {
   width: 100vw;
   margin-left: calc(-50vw + 50%);
   padding: 20px 0;
+  text-align: center;
 }
 
+@media (max-width: 640px) {
+  .footer__contacts {
+    flex-direction: column;
+  }
+}
 .footer__link {
   text-decoration: none;
   padding: 18px 20px;
