@@ -599,11 +599,24 @@ h3, .header3 {
 }
 
 .price__servises {
-  list-style-type: square;
-  margin-left: 16px;
+  list-style-type: none;
   display: flex;
   flex-direction: column;
   gap: 4px;
+}
+.price__servises li {
+  position: relative;
+  padding-left: 12px;
+}
+.price__servises li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background-color: #222222;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
 }
 
 .price__card__button {

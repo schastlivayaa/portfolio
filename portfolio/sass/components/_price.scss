@@ -53,11 +53,26 @@
 }
 
 .price__servises {
-    list-style-type: square;
-    margin-left: 16px;
+    list-style-type: none;
     display: flex;
     flex-direction: column;
     gap: 4px;
+
+    li {
+        position: relative;
+        padding-left: 12px;
+
+        &::before {
+            content: "";
+            width: 6px;
+            height: 6px;
+            background-color: $color-dark;
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+    }
 }
 
 .price__card__button {
