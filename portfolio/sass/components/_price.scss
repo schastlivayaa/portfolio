@@ -16,9 +16,15 @@
 
 .price__cards {
     display: flex;
-    justify-content: space-between;
     flex-wrap: wrap;
-    gap: 20px;
+    justify-content: center;
+    gap: 40px;
+}
+
+@media (max-width: calc($content-width - 1px)) {
+    .price__cards {
+        gap: 20px;
+    }
 }
 
 .price__card {

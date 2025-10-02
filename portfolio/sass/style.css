@@ -546,11 +546,16 @@ h3, .header3 {
 
 .price__cards {
   display: flex;
-  justify-content: space-between;
   flex-wrap: wrap;
-  gap: 20px;
+  justify-content: center;
+  gap: 40px;
 }
 
+@media (max-width: 1439px) {
+  .price__cards {
+    gap: 20px;
+  }
+}
 .price__card {
   width: 320px;
   height: 500px;
