@@ -49,6 +49,11 @@
     justify-content: space-between;
     align-items: center;
     @extend %transition;
+    
+    &::-webkit-details-marker {
+        display: none;
+    }
+
     @include hover {
         color: $color-hover;
         
