@@ -151,6 +151,15 @@ h3, .header3 {
 #burger-toggle {
   display: none;
 }
+#burger-toggle:checked + .burger::after {
+  transform: rotate(45deg);
+  top: 50%;
+}
+#burger-toggle:checked + .burger::before {
+  transform: rotate(-45deg);
+  width: 20px;
+  top: 50%;
+}
 
 .link-button {
   display: inline-flex;
