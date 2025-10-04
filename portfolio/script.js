@@ -1,3 +1,4 @@
+/* СЛАЙДЕР */
 const track = document.querySelector('.slider__track');
 const left = document.querySelector('.slider__zone_left');
 const right = document.querySelector('.slider__zone_right');
@@ -27,3 +28,18 @@ left.addEventListener('mouseleave', stopScroll);
 
 right.addEventListener('mouseenter', () => startScroll(5));
 right.addEventListener('mouseleave', stopScroll);
+
+/* АККОРДЕОН */
+const detailsElements = document.querySelectorAll('.accordion__item');
+
+detailsElements.forEach(details => {
+    const summary = details.querySelector('.accordion__item__title');
+
+    summary.addEventListener('click', () => {
+        detailsElements.forEach(otherDetails => {
+            if(otherDetails !== details) {
+                otherDetails.removeAttribute('open');
+            }
+        });
+    });
+});
