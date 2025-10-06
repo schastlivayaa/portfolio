@@ -3,15 +3,16 @@
 
     li {
         list-style: none;
-        padding: 18px 20px;
-        cursor: pointer;
-        @extend %transition;
+        
         a {
             color: $color-light;
+            display: block;
+            padding: 18px 20px;
             @extend %title-font;
             @include font(1.6rem, 2.4rem);
             text-decoration: none;
             @extend %transition;
+            
             @include hover {
                 color: $color-hover;
             }
@@ -23,10 +24,11 @@
     display: none;
 }
 
+#burger-toggle {
+    display: none;
+}
+
 @media (max-width: $tablet-width) {
-    .navigation {
-        display: none;
-    }
     .burger {
         display: block;
         position: relative;
@@ -34,35 +36,51 @@
         height: 60px;
         cursor: pointer;
     }
+    .burger::after, .burger::before {
+        content: '';
+        position: absolute;
+        right: 20px;
+        height: 2px;
+        background-color: $color-light;
+        transition: .3s;
+    }
+    .burger::after {
+        bottom: 25px;
+        width: 20px;
+    }
+    .burger::before {
+        top: 25px;
+        width: 12px;
+    }
+    #burger-toggle {
+        &:checked + .burger::after {
+            transform: rotate(45deg);
+            top: 50%;
+        }
+        &:checked + .burger::before {
+            transform: rotate(-45deg);
+            width: 20px;
+            top: 50%;
+        }
+    }
+    .navigation {
+        position: fixed;
+        left: 100vw;
+        right: -100vw;
+        top: 60px;
+        bottom: 0;
+        z-index: 1;
+        background-color: $color-dark;
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        transition: .5s;
+    }
+    #burger-toggle:checked ~ .navigation{
+        right: 0;
+        left: 0;
+    }
 }
 
-.burger::after, .burger::before {
-    content: '';
-    position: absolute;
-    right: 20px;
-    height: 2px;
-    background-color: $color-light;
-    @extend %transition;
-}
 
-.burger::after {
-    bottom: 25px;
-    width: 20px;
-}
 
-.burger::before {
-    top: 25px;
-    width: 12px;
-}
-
-#burger-toggle {
-    display: none;
-
-    // &:checked + .burger::after {
-    //     transform: rotate(-45deg);
-    // }
-
-    // &:checked + .burger::before {
-    //     transform: rotate(45deg);
-    // }
-}

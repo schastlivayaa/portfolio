@@ -2,54 +2,8 @@
     background-color: $color-light;
 }
 
-.footer__title {
-    text-align: center;
-    padding: 40px 0 20px 0;
-}
-
 .footer__contacts {
     background-color: $color-dark;
-}
-
-.footer__form {
-    display: flex;
-    justify-content: center;
-    gap: 8px;
-    padding: 0 20px 20px 20px;
-    margin: auto;
-    >button {
-        min-width: 200px;
-    }
-    .form__input:nth-child(2)::placeholder {
-        color: $color-dark;
-    }
-}
-
-@media (max-width: calc($tablet-width - 1px)) {
-    .footer__form {
-        flex-direction: column;
-        max-width: 380px;
-    }
-}
-
-.form__input {
-    max-width: 380px;
-    // min-width: 256px;
-    width: 100%;
-    padding: 18px 12px;
-    border: 1px solid $color-dark;
-    @extend %title-font;
-    @include font(1.6rem, 2.4rem);
-    text-transform: uppercase;
-    @extend %transition;
-    &::placeholder {
-        @extend %title-font;
-        @include font(1.6rem, 2.4rem);
-        text-transform: uppercase;
-    }
-    @include hover {
-        border-color: $color-hover;
-    }
 }
 
 .footer__contacts {
