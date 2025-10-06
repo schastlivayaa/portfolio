@@ -48,6 +48,31 @@ left.addEventListener('mouseleave', stopScroll);
 right.addEventListener('mouseenter', () => startScroll(5));
 right.addEventListener('mouseleave', stopScroll);
 
+/* МОДАЛЬНОЕ ОКНО */
+const bookButtons = document.querySelectorAll('.price__card__button button');
+const modal = document.querySelector('.modal');
+const closeBtn = document.querySelector('.close-btn');
+
+bookButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+        modal.style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+    })
+})
+
+closeBtn.addEventListener('click', () => {
+    modal.style.display = 'none';
+    document.body.style.overflow = '';
+})
+
+modal.addEventListener('click', (e) => {
+    if (e.target === modal) {
+        modal.style.display = 'none';
+        document.body.style.overflow = '';
+    }
+})
+
+
 /* АККОРДЕОН */
 const detailsElements = document.querySelectorAll('.accordion__item');
 
