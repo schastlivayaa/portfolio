@@ -1,3 +1,22 @@
+/* БУРГЕР */
+const burgerToggle = document.getElementById('burger-toggle');
+const navLinks = document.querySelectorAll('.navigation li');
+
+burgerToggle.addEventListener('change', () => {
+    if (burgerToggle.checked) {
+        document.body.style.overflow = 'hidden';
+    } else {
+        document.body.style.overflow = '';
+    }
+})
+
+navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+        burgerToggle.checked = false;
+        document.body.style.overflow = '';
+    })
+})
+
 /* СЛАЙДЕР */
 const track = document.querySelector('.slider__track');
 const left = document.querySelector('.slider__zone_left');
