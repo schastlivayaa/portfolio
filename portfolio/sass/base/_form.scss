@@ -1,0 +1,50 @@
+.form {
+    padding: 40px 20px 20px;
+}
+
+.form__title {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.form__content {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: auto;
+    >button {
+        min-width: 200px;
+    }
+    .form__input:nth-child(2)::placeholder {
+        color: $color-dark;
+    }
+}
+
+.form__input {
+    max-width: 380px;
+    width: 100%;
+    padding: 18px 12px;
+    text-transform: uppercase;
+    border: 1px solid $color-dark;
+    @extend %transition;
+    
+    @extend %title-font;
+    @include font(1.6rem, 2.4rem);
+    
+    &::placeholder {
+        @extend %title-font;
+        @include font(1.6rem, 2.4rem);
+        text-transform: uppercase;
+    }
+    
+    @include hover {
+        border-color: $color-hover;
+    }
+}
+
+@media (max-width: calc($tablet-width - 1px)) {
+    .form__content {
+        flex-direction: column;
+        max-width: 380px;
+    }
+}
