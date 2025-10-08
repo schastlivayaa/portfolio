@@ -74,16 +74,29 @@ modal.addEventListener('click', (e) => {
 
 
 /* АККОРДЕОН */
-const detailsElements = document.querySelectorAll('.accordion__item');
+document.addEventListener('DOMContentLoaded', () => {
+    const detailsElements = document.querySelectorAll('.accordion__item');
+    const activeIndex = localStorage.getItem('active');
 
-detailsElements.forEach(details => {
-    const summary = details.querySelector('.accordion__item__title');
+    if (activeIndex !== null) {
+        detailsElements[activeIndex].setAttribute('open', '');
+    } else {
+        detailsElements[0].setAttribute('open', '');
+        localStorage.setItem('active', 0);
+    }
 
-    summary.addEventListener('click', () => {
-        detailsElements.forEach(otherDetails => {
-            if(otherDetails !== details) {
-                otherDetails.removeAttribute('open');
+    detailsElements.forEach((details, index) => {
+        details.addEventListener('toggle', () => {
+            if (details.hasAttribute('open')) {
+                detailsElements.forEach((otherDetails, idx) => {
+                    if (index !== idx) otherDetails.removeAttribute('open');
+                });
+                
+                localStorage.setItem('active', index);
+            } else {
+                const isAnyOpen = [...detailsElements].some(detail => detail.open);
+                if (!isAnyOpen) localStorage.removeItem('active');
             }
-        });
+        })
     });
 });
